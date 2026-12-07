@@ -43,13 +43,13 @@ In the original *Ratchet & Clank* (2002), Giant Clank is locked to two story sec
       <br /><sub><b>Gadgetron Vendor &amp; Ammo Economy</b> — Buy Giant Clank, GC Rockets, GC Blast, and Charges with native vendor previews and ammo boxes.</sub>
     </td>
     <td width="50%">
-      <img src="docs/assets/stills/03-transformation.webp" alt="Giant Clank transformation cutscene on Novalis" />
+      <img src="docs/assets/stills/03-transformation.webp" alt="Giant Clank transformation cutscene" />
       <br /><sub><b>Transform Anywhere</b> — Plays the original transformation cutscene and dialogue in any level.</sub>
     </td>
   </tr>
   <tr>
     <td width="50%">
-      <img src="docs/assets/stills/05-batalia-rockets.webp" alt="Giant Clank firing homing rockets on Batalia" />
+      <img src="docs/assets/stills/05-rockets.webp" alt="Giant Clank firing homing rockets" />
       <br /><sub><b>Homing Rockets &amp; Explosions</b> — Twin arm-pod volleys tuned for normal-planet enemies with impact camera shake.</sub>
     </td>
     <td width="50%">
@@ -59,11 +59,11 @@ In the original *Ratchet & Clank* (2002), Giant Clank is locked to two story sec
   </tr>
   <tr>
     <td width="50%">
-      <img src="docs/assets/stills/07-metropolis.webp" alt="Giant Clank stomping through Metropolis" />
+      <img src="docs/assets/stills/07-city.webp" alt="Giant Clank stomping through a city level" />
       <br /><sub><b>Built for Normal Planets</b> — Automatic ledge stepping, walk-through crates, instant explosive crates, and tuned camera.</sub>
     </td>
     <td width="50%">
-      <img src="docs/assets/stills/10-android-train.webp" alt="Giant Clank on the Metropolis train on Android" />
+      <img src="docs/assets/stills/10-android-train.webp" alt="Giant Clank on Android" />
       <br /><sub><b>Desktop &amp; Android ARM64</b> — PAL v2.00 and NTSC-U v1.00 behave identically on Windows; Android ARM64 builds are experimental.</sub>
     </td>
   </tr>
@@ -75,11 +75,11 @@ In the original *Ratchet & Clank* (2002), Giant Clank is locked to two story sec
 <table>
   <tr>
     <td width="50%"><img src="docs/assets/stills/02-vendor-buy.webp" alt="Buying Giant Clank at a vendor" /><br /><sub>Buying Giant Clank at a Gadgetron vendor</sub></td>
-    <td width="50%"><img src="docs/assets/stills/04-novalis-combat.webp" alt="Giant Clank jumping across Novalis" /><br /><sub>Jump &amp; stomp shockwave on Novalis</sub></td>
+    <td width="50%"><img src="docs/assets/stills/04-jump-stomp.webp" alt="Giant Clank jumping" /><br /><sub>Jump &amp; stomp shockwave</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/assets/stills/06-batalia-combat.webp" alt="Giant Clank melee combat on Batalia" /><br /><sub>Three-hit punch combo on Batalia</sub></td>
-    <td width="50%"><img src="docs/assets/stills/08-gaspar-action.webp" alt="Giant Clank beside crates on Gaspar" /><br /><sub>Crates &amp; native shortfall ammo drops on Gaspar</sub></td>
+    <td width="50%"><img src="docs/assets/stills/06-punch-combo.webp" alt="Giant Clank melee combat" /><br /><sub>Three-hit punch combo</sub></td>
+    <td width="50%"><img src="docs/assets/stills/08-crates.webp" alt="Giant Clank beside crates" /><br /><sub>Crates &amp; native shortfall ammo drops</sub></td>
   </tr>
 </table>
 </details>
