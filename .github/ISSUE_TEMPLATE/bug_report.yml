@@ -1,0 +1,92 @@
+name: Bug report
+description: Report a crash, parity regression, or wrong behaviour in Giant Clank Unleashed.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please read [CONTRIBUTING.md](../../CONTRIBUTING.md) first.
+        This tracker is for **bug reports only** — feature ideas belong in GitHub Discussions.
+
+  - type: dropdown
+    id: game_version
+    attributes:
+      label: Ratchet & Clank (2002) disc version
+      options:
+        - PAL v2.00 (SCES-50916)
+        - NTSC-U v1.00 (SCUS-97199)
+        - Other (unsupported)
+    validations:
+      required: true
+
+  - type: input
+    id: rac2_version
+    attributes:
+      label: Ratchet & Clank 2 (Going Commando) disc version
+      placeholder: "e.g. PAL, NTSC-U v1.01, NTSC-U v2.00"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Windows (x86_64)
+        - Android (arm64-v8a)
+        - Linux (x86_64 / aarch64)
+        - macOS (arm64 / x86_64)
+    validations:
+      required: true
+
+  - type: input
+    id: versions
+    attributes:
+      label: OpenRAC, SDK, and Giant Clank versions
+      placeholder: "e.g. OpenRAC 1.2.0 / SDK 1.42 / Giant Clank 0.1.0 (commit abc1234)"
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Exact reproduction steps
+      description: Level, non-default settings (if any), and step-by-step actions.
+      placeholder: |
+        1. Load level ...
+        2. Transform into Giant Clank ...
+        3. Press ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected_actual
+    attributes:
+      label: Expected vs. actual behaviour
+    validations:
+      required: true
+
+  - type: textarea
+    id: log
+    attributes:
+      label: Log excerpt (including `[mod giant-clank]` lines)
+      render: text
+    validations:
+      required: true
+
+  - type: textarea
+    id: media
+    attributes:
+      label: Screenshot or short clip (optional, required for visual bugs)
+      description: Drag and drop an image or link a short clip.
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Verification checks
+      options:
+        - label: I tested with the Giant Clank mod disabled and confirmed this does NOT happen in unmodded OpenRAC.
+          required: true
+        - label: I confirmed this is a bug (not a feature request or balance preference).
+          required: true

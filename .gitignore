@@ -1,0 +1,13 @@
+/build*/
+/dist/
+/.sdk/
+/.claude/
+/gc/
+/docs/_internal/
+__pycache__/
+.DS_Store
+
+/stage/
+/runs/
+*.log
+*.bak

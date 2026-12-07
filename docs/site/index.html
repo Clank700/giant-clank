@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Giant Clank Unleashed — OpenRAC Mod</title>
+  <style>
+    :root {
+      --bg: #0c0f14;
+      --panel: #141922;
+      --border: #273142;
+      --text: #e6ecf5;
+      --muted: #9aa7bd;
+      --accent: #e07b39;
+      --teal: #58b9c4;
+      --green: #69d84f;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: radial-gradient(circle at 50% -10%, #1d2636 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    a { color: var(--teal); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 32px 20px 64px; }
+    .hero { text-align: center; padding: 28px 16px 36px; border-bottom: 1px solid var(--border); }
+    .hero img.logo { max-width: 560px; width: 100%; height: auto; filter: drop-shadow(0 12px 28px rgba(0,0,0,0.65)); }
+    .tagline { font-size: 1.2rem; color: var(--muted); margin: 14px auto 18px; max-width: 660px; }
+    .badges { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-bottom: 22px; }
+    .badge {
+      font-size: 0.82rem; font-weight: 600; padding: 4px 11px; border-radius: 999px;
+      background: var(--panel); border: 1px solid var(--border); color: var(--text);
+    }
+    .badge.ok { border-color: #2f5c35; color: var(--green); }
+    .badge.accent { border-color: #6b3c1f; color: var(--accent); }
+    .nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; font-weight: 600; }
+    .callout {
+      margin: 28px 0; padding: 16px 20px; border-radius: 10px;
+      background: rgba(88, 185, 196, 0.08); border: 1px solid rgba(88, 185, 196, 0.35);
+      color: var(--text); font-size: 0.96rem;
+    }
+    h2 {
+      margin: 44px 0 16px; font-size: 1.55rem; letter-spacing: 0.02em;
+      border-bottom: 1px solid var(--border); padding-bottom: 8px;
+    }
+    .trailer-box {
+      position: relative; max-width: 780px; margin: 0 auto; border-radius: 12px;
+      overflow: hidden; border: 1px solid var(--border); background: #000;
+      box-shadow: 0 16px 40px rgba(0,0,0,0.55);
+    }
+    .trailer-box img { display: block; width: 100%; height: auto; opacity: 0.88; }
+    .trailer-pill {
+      position: absolute; bottom: 16px; left: 50%; transform: translateX(-50%);
+      background: rgba(12, 15, 20, 0.88); border: 1px solid var(--accent);
+      color: #fff; padding: 8px 18px; border-radius: 999px; font-weight: 700; font-size: 0.92rem;
+      white-space: nowrap;
+    }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
+    figure {
+      margin: 0; background: var(--panel); border: 1px solid var(--border);
+      border-radius: 10px; overflow: hidden;
+    }
+    figure img { display: block; width: 100%; height: auto; }
+    figcaption { padding: 10px 14px; font-size: 0.9rem; color: var(--muted); }
+    figcaption strong { color: var(--text); }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+    .card { background: var(--panel); border: 1px solid var(--border); border-radius: 10px; padding: 16px 18px; }
+    .card h3 { margin: 0 0 6px; font-size: 1.05rem; color: var(--accent); }
+    .card p { margin: 0; font-size: 0.92rem; color: var(--muted); }
+    ol.install { background: var(--panel); border: 1px solid var(--border); border-radius: 10px; padding: 18px 24px 18px 40px; }
+    ol.install li { margin: 8px 0; }
+    .ai-use { text-align: center; padding: 12px 0; }
+    .ai-use img { max-width: 320px; width: 100%; border-radius: 10px; border: 1px solid var(--border); }
+    footer {
+      margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--border);
+      font-size: 0.85rem; color: var(--muted); text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <img class="logo" src="../assets/logo.png" alt="Giant Clank Unleashed" />
+      <p class="tagline">Play as <strong>Giant Clank</strong> in every level of <em>Ratchet &amp; Clank</em> (2002) on OpenRAC — with his full moveset, transformation cutscenes, HUD, voice lines, and native ammo economy.</p>
+      <div class="badges">
+        <span class="badge">MIT License</span>
+        <span class="badge accent">OpenRAC SDK 1.42+</span>
+        <span class="badge ok">RAC1 PAL 2.00 · NTSC-U 1.00</span>
+        <span class="badge">Windows · Android ARM64 (experimental)</span>
+        <span class="badge">Pre-release</span>
+      </div>
+      <nav class="nav">
+        <a href="../FEATURES.md">Features</a>
+        <a href="../VS-NATIVE.md">Vs. Native</a>
+        <a href="../INSTALL.md">Install</a>
+        <a href="../SETTINGS.md">Settings</a>
+        <a href="../FAQ.md">FAQ</a>
+        <a href="../DEVELOPING.md">Developing</a>
+        <a href="../../CREDITS.md">Credits</a>
+      </nav>
+    </header>
+
+    <div class="callout">
+      <strong>Zero game assets included.</strong> Every model, texture, animation, cutscene, sound, and HUD icon is decoded at run time from your own legally owned copies of <em>Ratchet &amp; Clank</em> (2002) and <em>Ratchet &amp; Clank 2: Going Commando</em>.
+    </div>
+
+    <section id="trailer">
+      <h2>Trailer</h2>
+      <a class="trailer-box" href="https://youtu.be/zDsR9Qux31o" style="display:block;text-decoration:none">
+        <img src="https://img.youtube.com/vi/zDsR9Qux31o/maxresdefault.jpg" alt="Giant Clank Unleashed trailer (watch on YouTube)" />
+        <div class="trailer-pill">▶ Watch the trailer on YouTube</div>
+      </a>
+    </section>
+
+    <section id="gallery">
+      <h2>Gameplay Gallery</h2>
+      <div class="grid">
+        <figure>
+          <img src="../assets/stills/01-vendor-ammo.webp" alt="Buying GC Rockets ammo at a Gadgetron vendor" />
+          <figcaption><strong>Gadgetron Vendor &amp; Ammo</strong> — Buy Giant Clank, GC Rockets, GC Blast, and Charges with native vendor previews and ammo boxes.</figcaption>
+        </figure>
+        <figure>
+          <img src="../assets/stills/03-transformation.webp" alt="Giant Clank transformation cutscene on Novalis" />
+          <figcaption><strong>Transform Anywhere</strong> — Plays the original transformation cutscene and speech in any level.</figcaption>
+        </figure>
+        <figure>
+          <img src="../assets/stills/05-batalia-rockets.webp" alt="Giant Clank firing homing rockets on Batalia" />
+          <figcaption><strong>Homing Rockets</strong> — Twin arm-pod volleys tuned for normal-planet enemies with impact camera shake.</figcaption>
+        </figure>
+        <figure>
+          <img src="../assets/stills/09-drek-boss.webp" alt="Giant Clank firing Triangle Cannon Blast against Chairman Drek" />
+          <figcaption><strong>Charged Cannon Blast</strong> — Expanding shockwave sphere, 3-hit punch combo, and Drek flinch support.</figcaption>
+        </figure>
+        <figure>
+          <img src="../assets/stills/07-metropolis.webp" alt="Giant Clank stomping through Metropolis" />
+          <figcaption><strong>Built for Normal Planets</strong> — Automatic ledge stepping, walk-through crates, and instant explosive crates.</figcaption>
+        </figure>
+        <figure>
+          <img src="../assets/stills/10-android-train.webp" alt="Giant Clank on the Metropolis train on Android" />
+          <figcaption><strong>Desktop &amp; Android ARM64</strong> — PAL v2.00 and NTSC-U v1.00 behave identically on Windows; Android ARM64 builds are experimental.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="highlights">
+      <h2>Highlights</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Native Vendor Economy</h3>
+          <p>Unlock Giant Clank for 180,000 bolts (25% off with the Persuader) and restock GC Rockets, GC Blast, and Charges at vendors or the PDA.</p>
+        </div>
+        <div class="card">
+          <h3>Full Moveset Anywhere</h3>
+          <p>Homing Rockets (Circle), 3-Hit Punch Combo (Square), Charged Cannon Blast (Triangle), and Jump Stomp (Cross) with R3 turn-back.</p>
+        </div>
+        <div class="card">
+          <h3>Planet-Ready Traversal</h3>
+          <p>Automatic ledge stepping, walk-through crates, instant explosive crates, and native shortfall-first ammo crate drops.</p>
+        </div>
+        <div class="card">
+          <h3>Safe Saves &amp; Hand-Off</h3>
+          <p>Scrubbed memory cards stay clean without the mod, and native Quartu / Veldin II Giant Clank pads play untouched.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="install">
+      <h2>Quick Install</h2>
+      <ol class="install">
+        <li>Install <strong>OpenRAC</strong> (launcher <strong>1.2.0+</strong>, Mod SDK <strong>1.42+</strong>) with your own legally owned <em>Ratchet &amp; Clank</em> (2002) (PAL v2.00 or NTSC-U v1.00) <strong>and</strong> <em>Ratchet &amp; Clank 2: Going Commando</em> (NTSC v1.01, NTSC v2.00, or PAL).</li>
+        <li>Open the OpenRAC launcher → <strong>Mods</strong> tab → import the Giant Clank mod archive and enable it.</li>
+        <li>Buy <strong>Giant Clank</strong> at any Gadgetron vendor, open Quick Select (<strong>Triangle</strong> → <strong>R1</strong> for page 2), and press <strong>Circle</strong> to transform.</li>
+      </ol>
+    </section>
+
+    <section id="ai-use">
+      <h2>AI Use</h2>
+      <div class="ai-use">
+        <img src="../assets/third-party/ai-use.gif" alt="AI Use" />
+      </div>
+    </section>
+
+    <footer>
+      <p>MIT License — Copyright &copy; 2026 <strong>Clank700</strong> and the Giant Clank mod contributors · <a href="../../CREDITS.md">Credits &amp; Notices</a></p>
+      <p><em>Ratchet &amp; Clank is a trademark of Sony Interactive Entertainment, developed by Insomniac Games. Unofficial fan mod, not affiliated with Sony, Insomniac Games, or the OpenRAC maintainers. Gameplay stills are shown for illustration only.</em></p>
+    </footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Feature Ideas & Discussions
+    url: https://github.com/Clank700/giant-clank-unleashed/discussions
+    about: Suggest new features or discuss balance ideas (PRs are bug fixes only).
