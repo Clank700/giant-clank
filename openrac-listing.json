@@ -1,0 +1,45 @@
+{
+  "description": "Buy Giant Clank at any Gadgetron vendor and transform in any level of Ratchet & Clank (2002): homing rockets, a 3-hit punch combo, a charged cannon blast and a stomping jump, with his own ammo, charges and HUD. Needs RAC2 installed too (HUD icons are read from it at run time); no game assets are included.",
+  "tags": [
+    "gameplay"
+  ],
+  "impact": [
+    "gameplay"
+  ],
+  "aiAssisted": true,
+  "links": {
+    "bugs": "https://github.com/Clank700/giant-clank/issues"
+  },
+  "media": {
+    "icon": null,
+    "banner": null,
+    "screenshots": [
+      {
+        "src": "docs/assets/stills/01-vendor-ammo.webp",
+        "caption": "Buying ammo and charges at a Gadgetron vendor"
+      },
+      {
+        "src": "docs/assets/stills/03-transformation.webp",
+        "caption": "The transformation cutscene, in any level"
+      },
+      {
+        "src": "docs/assets/stills/05-rockets.webp",
+        "caption": "Homing rocket volleys"
+      },
+      {
+        "src": "docs/assets/stills/09-drek-boss.webp",
+        "caption": "Charged cannon blast against Chairman Drek"
+      },
+      {
+        "src": "docs/assets/stills/04-jump-stomp.webp",
+        "caption": "Jump and stomp shockwave"
+      }
+    ],
+    "videos": [
+      {
+        "youtube": "https://youtu.be/zDsR9Qux31o",
+        "caption": "Trailer"
+      }
+    ]
+  }
+}
