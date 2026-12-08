@@ -1,18 +1,20 @@
 {
-  "description": "Buy Giant Clank at any Gadgetron vendor and transform in any level of Ratchet & Clank (2002): homing rockets, a 3-hit punch combo, a charged cannon blast and a stomping jump, with his own ammo, charges and HUD. Needs RAC2 installed too (HUD icons are read from it at run time); no game assets are included.",
+  "description": "Play as Giant Clank in any Ratchet & Clank (2002) level. Buy him at Gadgetron vendors, equip him on the weapon wheel, and transform to use homing rockets, punches, cannon blasts, and jump stomps with native vendor/PDA ammo and 30 settings. Needs Ratchet & Clank 2 installed for runtime HUD icons.",
   "tags": [
-    "gameplay"
+    "gameplay",
+    "ui"
   ],
   "impact": [
     "gameplay"
   ],
   "aiAssisted": true,
   "links": {
-    "bugs": "https://github.com/Clank700/giant-clank/issues"
+    "bugs": "https://github.com/Clank700/giant-clank/issues",
+    "docs": "https://github.com/Clank700/giant-clank/blob/master/docs/CONTROLS.md"
   },
   "media": {
     "icon": null,
-    "banner": null,
+    "banner": "docs/assets/banner.jpg",
     "screenshots": [
       {
         "src": "docs/assets/stills/01-vendor-ammo.webp",
