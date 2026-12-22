@@ -4043,6 +4043,16 @@ void load(openrac::Mod& mod) {
     // The ticker sentence of the mod's vendor rows (shop.cpp, findings 129).
     mod.hook<openrac::rac1::msg_string>([&mod](auto original, std::int32_t id) { return original(gcmod::ticker_before(mod, id)); });
 
+    // The in-play Quick Select keeps to what the player put on it (quick_select.cpp).
+    mod.hook<openrac::rac1::Hud_QuickSelect_Update>([&mod](auto original, std::uint32_t selector) {
+        gcmod::quick_select_update(mod, selector);
+        original(selector);
+    });
+    mod.hook<openrac::rac1::Hud_QuickSelect_Draw>([&mod](auto original, std::uint32_t panel) {
+        gcmod::quick_select_draw(mod);
+        return original(panel);
+    });
+
     // The slot file follows the game's own save (findings 127): written when the game writes its save, read back when it restores one, emptied at a new game.
     mod.hook<openrac::rac1::Save_Prepare>([&mod](auto original, std::int32_t a, std::int32_t b) {
         const auto held = gcmod::card_scrub(mod);
@@ -4605,7 +4615,7 @@ void load(openrac::Mod& mod) {
 
 }  // namespace
 
-OPENRAC_MOD_CPP("giant-clank", "0.1.0", load)
+OPENRAC_MOD_CPP("giant-clank", "0.1.1", load)
 
 extern "C" OPENRAC_MOD_EXPORT void openrac_mod_unload(void) {
     baked::stop();

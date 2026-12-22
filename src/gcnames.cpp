@@ -131,7 +131,7 @@ const char* fname_raw(const char* pal) {
 Disc disc_for(std::string_view version) {
     Disc d;   // PAL v2.00
     if (version != "ntsc") return d;
-    d.layout = 0x141EA0; d.hero = 0x13F350; d.bolts = 0x15ED98; d.ammo = 0x13D428; d.owned = 0x13D4C0;   // boot exe, byte-paired (tools/ntsc_check.py) and in the port's table
+    d.layout = 0x141EA0; d.wheel_table = 0x15FAC0; d.hero = 0x13F350; d.bolts = 0x15ED98; d.ammo = 0x13D428; d.owned = 0x13D4C0;   // boot exe, byte-paired (tools/ntsc_check.py) and in the port's table
     d.price_l0 = 0x1C40B0; d.dialog_l0 = 0x1CA4C0;
     d.ticks_per_second = 60.0f;
     d.hud_tan_ratio = 0.775f;      // update_view_context.c:82-86: pal_mode ? 0.756 : 0.775; the NTSC-U disc runs the non-PAL branch

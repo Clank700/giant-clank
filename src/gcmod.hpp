@@ -65,6 +65,7 @@ struct Disc {
     openrac::gaddr ammo = 0x13D530;      // s32[37], by item id
     openrac::gaddr owned = 0x13D5C8;     // u8[0x25], by item id
     openrac::gaddr layout = 0x141FA0;    // s32[8]: the player's quick-select layout (item ids, 0 = empty), part of the game's save
+    openrac::gaddr wheel_table = 0x15FB78;   // the in-play Quick Select's table pointer (level-0 data): the ring's eight slots, 0x1C each
     openrac::gaddr price_l0 = 0x1C43B0;  // vendor price records (level-0 data), 0x18 each, by item id
     openrac::gaddr dialog_l0 = 0x1CA7C0; // the vendor menu's state (level-0 data)
     float ticks_per_second = 60.0f;   // the port ticks at 60 a second (measured), PAL and NTSC alike
@@ -118,6 +119,10 @@ struct Disc {
     bool hud_icons = true;
 };
 extern Disc D;
+// quick_select.cpp: the in-play ring keeps to the items the player put on it.
+void quick_select_update(openrac::Mod& mod, std::uint32_t selector);
+void quick_select_draw(openrac::Mod& mod);
+
 Disc disc_for(std::string_view version);   // the table of "pal" or "ntsc" (gcnames.cpp)
 void disc_dump(openrac::Mod& mod);          // GC_DEBUG_DISCTABLE: the resolved Disc and symbol tables of both discs, logged
 

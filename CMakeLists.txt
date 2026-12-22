@@ -52,7 +52,7 @@ if(sdk_minor GREATER 20)
   configure_file(LICENSE integration-manifest/LICENSE COPYONLY)
 endif()
 
-openrac_add_mod(giant_clank MANIFEST "${package_manifest}" SOURCES src/mod.cpp src/gc_model.cpp src/combat.cpp src/blast_native.cpp src/circle_fx.cpp src/shop.cpp src/ammo_crates.cpp src/ammo_models.cpp src/ammo_view.cpp src/sounds.cpp src/hudgfx.cpp src/fx.cpp src/rider_model.cpp src/transform_scene.cpp src/scene_clip.cpp src/assets/disc.cpp src/assets/wad.cpp src/assets/snd.cpp src/assets/particles.cpp src/assets/hud.cpp src/hud_icons.cpp src/gamedata.cpp src/gcnames.cpp)
+openrac_add_mod(giant_clank MANIFEST "${package_manifest}" SOURCES src/mod.cpp src/gc_model.cpp src/combat.cpp src/blast_native.cpp src/circle_fx.cpp src/shop.cpp src/ammo_crates.cpp src/ammo_models.cpp src/ammo_view.cpp src/sounds.cpp src/hudgfx.cpp src/fx.cpp src/rider_model.cpp src/transform_scene.cpp src/scene_clip.cpp src/assets/disc.cpp src/assets/wad.cpp src/assets/snd.cpp src/assets/particles.cpp src/assets/hud.cpp src/hud_icons.cpp src/gamedata.cpp src/gcnames.cpp src/quick_select.cpp)
 
 # Developer build: the GC_* environment knobs (reference mode, test wallet, debug logs) are compiled in.
 option(GC_DEV "developer knobs through the environment (tools/run.cjs)" OFF)
